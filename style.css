@@ -1,0 +1,95 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    background: black;
+    color: white;
+    justify-content: center;
+    padding: 30px;
+    margin: 50px auto;
+    font-family: cursive;
+    min-width: 600px;
+    max-width: 600px;
+
+}
+
+
+.input__contianer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: orange;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+.input__contianer input{
+    border: none;
+    background: transparent;
+    color: white;
+    padding: 10px;
+    font-family: cursive;
+    width: 400px;
+
+}
+.input__contianer input::placeholder{
+    color: white;
+    opacity: 0.6;
+}
+
+.input__contianer input:focus{
+    border: none;
+    background: transparent;
+    outline: none;
+    color: white;
+}
+.uncomplete{
+    color: black;
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.add__button{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    font-family: cursive;
+    
+
+}
+
+
+.todos__container{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    padding: 10px ;
+    border-radius: 10px;
+    font-family: cursive;
+    background: orange;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+        min-width: 500px;
+
+    
+}
+.main p{
+       max-width: 400px;
+
+}
+
+
+.delete__todos{
+    /* padding: 10px; */
+    height: 30px;
+    width: 130px;
+    border-radius: 10px;
+    border: none;
+    padding: 5px;
+    align-self: center;
+    font-family: cursive;
+}
